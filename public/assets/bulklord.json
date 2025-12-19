@@ -1,0 +1,890 @@
+{ "frames": {
+   "Pirate Muscle Sprite Sheet (Idle) 0.ase": {
+    "frame": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Idle) 1.ase": {
+    "frame": { "x": 128, "y": 0, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Idle) 2.ase": {
+    "frame": { "x": 256, "y": 0, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Idle) 3.ase": {
+    "frame": { "x": 384, "y": 0, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Idle) 4.ase": {
+    "frame": { "x": 512, "y": 0, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Idle) 5.ase": {
+    "frame": { "x": 640, "y": 0, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Idle) 6.ase": {
+    "frame": { "x": 768, "y": 0, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Idle) 7.ase": {
+    "frame": { "x": 896, "y": 0, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Idle) 8.ase": {
+    "frame": { "x": 1024, "y": 0, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Idle) 9.ase": {
+    "frame": { "x": 1152, "y": 0, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Idle) 10.ase": {
+    "frame": { "x": 1280, "y": 0, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Idle) 11.ase": {
+    "frame": { "x": 1408, "y": 0, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Movement) 0.ase": {
+    "frame": { "x": 0, "y": 96, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Movement) 1.ase": {
+    "frame": { "x": 128, "y": 96, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Movement) 2.ase": {
+    "frame": { "x": 256, "y": 96, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Movement) 3.ase": {
+    "frame": { "x": 384, "y": 96, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Movement) 4.ase": {
+    "frame": { "x": 512, "y": 96, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Movement) 5.ase": {
+    "frame": { "x": 640, "y": 96, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Movement) 6.ase": {
+    "frame": { "x": 768, "y": 96, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Movement) 7.ase": {
+    "frame": { "x": 896, "y": 96, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Movement) 8.ase": {
+    "frame": { "x": 1024, "y": 96, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Movement) 9.ase": {
+    "frame": { "x": 1152, "y": 96, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Movement) 10.ase": {
+    "frame": { "x": 1280, "y": 96, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Movement) 11.ase": {
+    "frame": { "x": 1408, "y": 96, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Attack) 0.ase": {
+    "frame": { "x": 0, "y": 192, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Attack) 1.ase": {
+    "frame": { "x": 128, "y": 192, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Attack) 2.ase": {
+    "frame": { "x": 256, "y": 192, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Attack) 3.ase": {
+    "frame": { "x": 384, "y": 192, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Attack) 4.ase": {
+    "frame": { "x": 512, "y": 192, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Attack) 5.ase": {
+    "frame": { "x": 640, "y": 192, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Attack) 6.ase": {
+    "frame": { "x": 768, "y": 192, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Attack) 7.ase": {
+    "frame": { "x": 896, "y": 192, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Attack) 8.ase": {
+    "frame": { "x": 1024, "y": 192, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Attack) 9.ase": {
+    "frame": { "x": 1152, "y": 192, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Attack) 10.ase": {
+    "frame": { "x": 1280, "y": 192, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Attack) 11.ase": {
+    "frame": { "x": 1408, "y": 192, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Take Aim) 0.ase": {
+    "frame": { "x": 0, "y": 288, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Take Aim) 1.ase": {
+    "frame": { "x": 128, "y": 288, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Take Aim) 2.ase": {
+    "frame": { "x": 256, "y": 288, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Take Aim) 3.ase": {
+    "frame": { "x": 384, "y": 288, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Take Aim) 4.ase": {
+    "frame": { "x": 512, "y": 288, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Take Aim) 5.ase": {
+    "frame": { "x": 640, "y": 288, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Take Aim) 6.ase": {
+    "frame": { "x": 768, "y": 288, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Take Aim) 7.ase": {
+    "frame": { "x": 896, "y": 288, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Take Aim) 8.ase": {
+    "frame": { "x": 1024, "y": 288, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Take Aim) 9.ase": {
+    "frame": { "x": 1152, "y": 288, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Take Aim) 10.ase": {
+    "frame": { "x": 1280, "y": 288, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Take Aim) 11.ase": {
+    "frame": { "x": 1408, "y": 288, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Shoot) 0.ase": {
+    "frame": { "x": 0, "y": 384, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Shoot) 1.ase": {
+    "frame": { "x": 128, "y": 384, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Shoot) 2.ase": {
+    "frame": { "x": 256, "y": 384, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Shoot) 3.ase": {
+    "frame": { "x": 384, "y": 384, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Shoot) 4.ase": {
+    "frame": { "x": 512, "y": 384, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Shoot) 5.ase": {
+    "frame": { "x": 640, "y": 384, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Shoot) 6.ase": {
+    "frame": { "x": 768, "y": 384, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Shoot) 7.ase": {
+    "frame": { "x": 896, "y": 384, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Shoot) 8.ase": {
+    "frame": { "x": 1024, "y": 384, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Shoot) 9.ase": {
+    "frame": { "x": 1152, "y": 384, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Shoot) 10.ase": {
+    "frame": { "x": 1280, "y": 384, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Shoot) 11.ase": {
+    "frame": { "x": 1408, "y": 384, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Explosion) 0.ase": {
+    "frame": { "x": 0, "y": 480, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Explosion) 1.ase": {
+    "frame": { "x": 128, "y": 480, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Explosion) 2.ase": {
+    "frame": { "x": 256, "y": 480, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Explosion) 3.ase": {
+    "frame": { "x": 384, "y": 480, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Explosion) 4.ase": {
+    "frame": { "x": 512, "y": 480, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Explosion) 5.ase": {
+    "frame": { "x": 640, "y": 480, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Explosion) 6.ase": {
+    "frame": { "x": 768, "y": 480, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Explosion) 7.ase": {
+    "frame": { "x": 896, "y": 480, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Explosion) 8.ase": {
+    "frame": { "x": 1024, "y": 480, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Explosion) 9.ase": {
+    "frame": { "x": 1152, "y": 480, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Explosion) 10.ase": {
+    "frame": { "x": 1280, "y": 480, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Explosion) 11.ase": {
+    "frame": { "x": 1408, "y": 480, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Damage) 0.ase": {
+    "frame": { "x": 0, "y": 576, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Damage) 1.ase": {
+    "frame": { "x": 128, "y": 576, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Damage) 2.ase": {
+    "frame": { "x": 256, "y": 576, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Damage) 3.ase": {
+    "frame": { "x": 384, "y": 576, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Damage) 4.ase": {
+    "frame": { "x": 512, "y": 576, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Damage) 5.ase": {
+    "frame": { "x": 640, "y": 576, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Damage) 6.ase": {
+    "frame": { "x": 768, "y": 576, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Damage) 7.ase": {
+    "frame": { "x": 896, "y": 576, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Damage) 8.ase": {
+    "frame": { "x": 1024, "y": 576, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Damage) 9.ase": {
+    "frame": { "x": 1152, "y": 576, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Damage) 10.ase": {
+    "frame": { "x": 1280, "y": 576, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Damage) 11.ase": {
+    "frame": { "x": 1408, "y": 576, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Death) 0.ase": {
+    "frame": { "x": 0, "y": 672, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Death) 1.ase": {
+    "frame": { "x": 128, "y": 672, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Death) 2.ase": {
+    "frame": { "x": 256, "y": 672, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Death) 3.ase": {
+    "frame": { "x": 384, "y": 672, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Death) 4.ase": {
+    "frame": { "x": 512, "y": 672, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Death) 5.ase": {
+    "frame": { "x": 640, "y": 672, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Death) 6.ase": {
+    "frame": { "x": 768, "y": 672, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Death) 7.ase": {
+    "frame": { "x": 896, "y": 672, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Death) 8.ase": {
+    "frame": { "x": 1024, "y": 672, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Death) 9.ase": {
+    "frame": { "x": 1152, "y": 672, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Death) 10.ase": {
+    "frame": { "x": 1280, "y": 672, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Death) 11.ase": {
+    "frame": { "x": 1408, "y": 672, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Cannonball) 0.ase": {
+    "frame": { "x": 0, "y": 768, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Cannonball) 1.ase": {
+    "frame": { "x": 128, "y": 768, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Cannonball) 2.ase": {
+    "frame": { "x": 256, "y": 768, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Cannonball) 3.ase": {
+    "frame": { "x": 384, "y": 768, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Cannonball) 4.ase": {
+    "frame": { "x": 512, "y": 768, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Cannonball) 5.ase": {
+    "frame": { "x": 640, "y": 768, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Cannonball) 6.ase": {
+    "frame": { "x": 768, "y": 768, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Cannonball) 7.ase": {
+    "frame": { "x": 896, "y": 768, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Cannonball) 8.ase": {
+    "frame": { "x": 1024, "y": 768, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Cannonball) 9.ase": {
+    "frame": { "x": 1152, "y": 768, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Cannonball) 10.ase": {
+    "frame": { "x": 1280, "y": 768, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   },
+   "Pirate Muscle Sprite Sheet (Cannonball) 11.ase": {
+    "frame": { "x": 1408, "y": 768, "w": 128, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 96 },
+    "sourceSize": { "w": 128, "h": 96 },
+    "duration": 100
+   }
+ },
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.15.4-x64",
+  "image": "Pirate Muscle Sprite Sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 1536, "h": 864 },
+  "scale": "1",
+  "frameTags": [
+  ],
+  "layers": [
+   { "name": "Idle", "opacity": 255, "blendMode": "normal" },
+   { "name": "Movement", "opacity": 255, "blendMode": "normal" },
+   { "name": "Attack", "opacity": 255, "blendMode": "normal" },
+   { "name": "Take Aim", "opacity": 255, "blendMode": "normal" },
+   { "name": "Shoot", "opacity": 255, "blendMode": "normal" },
+   { "name": "Explosion", "opacity": 255, "blendMode": "normal" },
+   { "name": "Damage", "opacity": 255, "blendMode": "normal" },
+   { "name": "Death", "opacity": 255, "blendMode": "normal" },
+   { "name": "Cannonball", "opacity": 255, "blendMode": "normal" }
+  ],
+  "slices": [
+  ]
+ }
+}
